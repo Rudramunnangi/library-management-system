@@ -1,0 +1,19 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+library_system
+
+# Data files generated at runtime
+books.dat
+members.dat
+
+# IDE / editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
