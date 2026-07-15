@@ -69,11 +69,10 @@ gcc main.c -o library_system
 8. Exit
 ```
 
-## Authors
+## Author
 
 - M. Rudra Reddy
-- Naroju Aravind
-- Debojit Majumdar
+
 
 **Course Facilitator:** Mr. Anudeep Meda, Assistant Professor
 **Department:** Computer Science and Engineering (AI & ML), Vardhaman College of Engineering
